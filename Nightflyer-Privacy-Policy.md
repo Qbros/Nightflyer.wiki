@@ -1,4 +1,4 @@
- <h2>Nightflyer Privacy Policy</h2> <p> Qbros. built the Nightflyer app as a Free app. This SERVICE is provided by
+ <h2>Privacy Policy</h2> <p> Qbros. built the Nightflyer app as a Free app. This SERVICE is provided by
                     Qbros. at no cost and is intended for use as is.
                   </p> <p>This page is used to inform visitors regarding our policies with the collection, use, and disclosure
                     of Personal Information if anyone decided to use our Service.
